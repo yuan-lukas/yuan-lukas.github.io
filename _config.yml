@@ -18,21 +18,23 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Your awesome title
-email: your-email@example.com
+title: 刘凯的个人主页  
+email: 3594191484@qq.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  云南大学信息学院智能科学与技术专业本科生，记录学习与技术探索。
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+twitter_username: 
+github_username:  yuan-lukas
 
 # Build settings
 theme: minima
 plugins:
   - jekyll-feed
+
+# 自定义头部（注入自定义CSS）
+custom_head: >-
+  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 
 # Exclude from processing.
 # The following items will not be processed, by default.
